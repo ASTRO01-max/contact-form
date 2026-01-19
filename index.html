@@ -1,0 +1,96 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- css -->
+    <link rel="stylesheet" href="./style.css">
+    <!-- icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- font -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Potta+One&display=swap" rel="stylesheet">
+    <!--  -->
+  
+</head>
+
+<body>
+    <div class="container">
+        <div class="left">
+            <h1 class="title">Ustozim<br /> Nurim</h1>
+
+            <ul class="info">
+                <li class="info_item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>ustozimnurim@gmail.com</span>
+                </li>
+                <li class="info_item">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>+998 90 777 70 07</span>
+                </li>
+                <li class="info_item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>PDP School </span>
+                </li>
+            </ul>
+
+            <div class="social">
+                <a class="social__btn" href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a class="social__btn" href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a class="social__btn" href="#"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+        </div>
+
+        <div class="right">
+            <h2 class="form__title">Ro'yxatdan o'tish</h2>
+            <form class="form" id="registerForm">
+                <!-- Email -->
+                <label class="field">
+                    <span class="field__label">Email</span>
+                    <div class="field__control">
+                        <input class="input" type="email" id="email" placeholder="ustozimnurim@gmail.com" required />
+                        <i class="fa-regular fa-circle-check field__icon"></i>
+                    </div>
+                </label>
+
+                <!-- Parol -->
+                <label class="field">
+                    <span class="field__label">Parol</span>
+                    <div class="field__control">
+                        <input class="input" type="password" id="password" placeholder="Parol" minlength="6" required />
+                        <button class="eye" type="button" id="togglePassword" aria-label="Parolni ko'rsat/yashir">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+                </label>
+
+                <!-- Parolni tasdiqlash -->
+                <label class="field">
+                    <span class="field__label">Parolni tasdiqlash</span>
+                    <div class="field__control">
+                        <input class="input" type="password" id="confirm" placeholder="Parolni tasdiqlash" minlength="6"
+                            required />
+                        <button class="eye" type="button" id="toggleConfirm" aria-label="Tasdiq parolni ko‘rsat/yashir">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+                </label>
+
+                <p class="hint" id="hint"></p>
+
+                <button class="submit" type="submit">
+                    <i class="fa-regular fa-paper-plane"></i>
+                    Saqlash
+                </button>
+        </div>
+
+    </div>
+
+    <script src="./index.js"></script>
+</body>
+
+</html>
